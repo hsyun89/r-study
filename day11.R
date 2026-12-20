@@ -243,7 +243,7 @@ dygraph(eco2) %>% dyRangeSelector()
 install.packages("ggplot2")
 install.packages("ggmap")
 library(ggmap)
-register_google(key='AIzaSyD-nx_y7aBlJgfgVZRaIwMbnShQJsxpryY')
+register_google(key='YOUR_GOOGLE_API_KEY')
 
 lon <- 127.0147559
 lat <- 37.5431424
@@ -332,6 +332,6 @@ df$gpsX <- as.numeric(as.character(df$gpsX))
 df$gpsY <- as.numeric(as.character(df$gpsY))
 gc <- data.frame(lon=df$gpsX, lat=df$gpsY);gc
 cen <- c(mean(gc$lon), mean(gc$lat))
-map <- get_googlemap(center=cen, key="AIzaSyD-nx_y7aBlJgfgVZRaIwMbnShQJsxpryY", source="google", maptype="roadmap",zoom=12, marker=gc)
+map <- get_googlemap(center=cen, key="YOUR_GOOGLE_API_KEY", source="google", maptype="roadmap",zoom=12, marker=gc)
 ggmap(map)
 

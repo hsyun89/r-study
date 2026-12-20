@@ -14,7 +14,7 @@ library(dplyr)
 library(ggmap)
 library(ggplot2)
 
-register_google(key='AIzaSyD-nx_y7aBlJgfgVZRaIwMbnShQJsxpryY')
+register_google(key='YOUR_GOOGLE_API_KEY')
 
 geocode('Seoul', source = 'google')
 geocode('Seoul', source = 'google', output = 'latlona')

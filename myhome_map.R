@@ -17,7 +17,7 @@ if(today=="토요일"|today=="일요일"){
 type
 #지도
 library(ggmap)
-register_google(key='AIzaSyD-nx_y7aBlJgfgVZRaIwMbnShQJsxpryY')
+register_google(key='YOUR_GOOGLE_API_KEY')
 
 mk <- geocode(enc2utf8("언주로 70길 10"), source = "google")
 cen <- c(mk$lon, mk$lat)

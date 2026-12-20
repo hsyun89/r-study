@@ -103,8 +103,8 @@ install.packages("RCurl")
 library(RCurl)
 library(XML)
 searchUrl<- "https://openapi.naver.com/v1/search/blog.xml"
-Client_ID <- "izGsqP2exeThwwEUVU3x"
-Client_Secret <- "WrwbQ1l6ZI"
+Client_ID <- Sys.getenv("NAVER_ID")
+Client_Secret <- Sys.getenv("NAVER_SECRET")
 query <- URLencode(iconv("여름추천요리","euc-kr","UTF-8")) #한글은 서버에 utf-8로 보내는게 좋음
 url<- paste(searchUrl, "?query=", query, "&display=20", sep="")
 doc<- getURL(url, httpheader = c('Content-Type' = "application/xml",
@@ -118,8 +118,8 @@ text
 library(RCurl)
 library(XML)
 searchUrl<- "https://openapi.naver.com/v1/search/news.xml"
-Client_ID <- "izGsqP2exeThwwEUVU3x"
-Client_Secret <- "WrwbQ1l6ZI"
+Client_ID <- Sys.getenv("NAVER_ID")
+Client_Secret <- Sys.getenv("NAVER_SECRET")
 query <- URLencode(iconv("미세먼지","euc-kr","UTF-8"))
 url<- paste(searchUrl, "?query=", query, "&display=20", sep="")
 doc<- getURL(url, httpheader = c('Content-Type' = "application/xml",

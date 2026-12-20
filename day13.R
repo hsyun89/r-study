@@ -90,7 +90,7 @@ wordcloud2(word_table,fontFamily = "맑은 고딕",size=5,color="random-light",b
 
 library(dplyr)
 library(ggmap)
-register_google(key='AIzaSyD-nx_y7aBlJgfgVZRaIwMbnShQJsxpryY')
+register_google(key='YOUR_GOOGLE_API_KEY')
 # 다음 소스는 참고만 하고 10개행 밑에 있는 load() 함수만 수행시키세용
 station_data <- read.csv("book/13._역별_주소_및_전화번호.csv")
 str(station_data)
